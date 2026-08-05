@@ -1,0 +1,45 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.2, pytest-9.1.0, pluggy-1.6.0 -- /home/ryzen/fast_api_generator_backend/env/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/ryzen/fast_api_generator_backend/outputs/1647722f-3c54-46eb-956c-fc9f2595719b
+configfile: pytest.ini
+plugins: langsmith-0.8.16, asyncio-1.4.0, anyio-4.14.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=session, asyncio_default_test_loop_scope=session
+collecting ... collected 28 items
+
+tests/test_auth.py::test_register PASSED                                 [  3%]
+tests/test_auth.py::test_login_valid PASSED                              [  7%]
+tests/test_auth.py::test_me PASSED                                       [ 10%]
+tests/test_auth.py::test_invalid_token PASSED                            [ 14%]
+tests/test_auth.py::test_login_invalid PASSED                            [ 17%]
+tests/test_discount_codes.py::test_create_discount_code PASSED           [ 21%]
+tests/test_discount_codes.py::test_list_discount_codes PASSED            [ 25%]
+tests/test_discount_codes.py::test_get_discount_code PASSED              [ 28%]
+tests/test_discount_codes.py::test_update_discount_code PASSED           [ 32%]
+tests/test_discount_codes.py::test_delete_discount_code PASSED           [ 35%]
+tests/test_orders.py::test_create_order PASSED                           [ 39%]
+tests/test_orders.py::test_list_orders PASSED                            [ 42%]
+tests/test_orders.py::test_get_order PASSED                              [ 46%]
+tests/test_orders.py::test_update_order_status PASSED                    [ 50%]
+tests/test_orders.py::test_delete_order PASSED                           [ 53%]
+tests/test_orders.py::test_oversell_rejected PASSED                      [ 57%]
+tests/test_products.py::test_create_product PASSED                       [ 60%]
+tests/test_products.py::test_list_products PASSED                        [ 64%]
+tests/test_products.py::test_get_product PASSED                          [ 67%]
+tests/test_products.py::test_update_product PASSED                       [ 71%]
+tests/test_products.py::test_delete_product PASSED                       [ 75%]
+tests/test_products.py::test_low_stock PASSED                            [ 78%]
+tests/test_reports.py::test_sales_report PASSED                          [ 82%]
+tests/test_returns.py::test_create_return PASSED                         [ 85%]
+tests/test_returns.py::test_list_returns PASSED                          [ 89%]
+tests/test_returns.py::test_get_return PASSED                            [ 92%]
+tests/test_returns.py::test_update_return PASSED                         [ 96%]
+tests/test_returns.py::test_delete_return PASSED                         [100%]
+
+=============================== warnings summary ===============================
+../../env/lib/python3.11/site-packages/passlib/utils/__init__.py:854
+  /home/ryzen/fast_api_generator_backend/env/lib/python3.11/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+    from crypt import crypt as _crypt
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 28 passed, 1 warning in 34.42s ========================

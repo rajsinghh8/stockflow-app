@@ -1,0 +1,12 @@
+INFO:     Will watch for changes in these directories: ['/home/ryzen/fast_api_generator_backend/outputs/1647722f-3c54-46eb-956c-fc9f2595719b']
+INFO:     Uvicorn running on http://0.0.0.0:57137 (Press CTRL+C to quit)
+INFO:     Started reloader process [4031624] using WatchFiles
+INFO:     Started server process [4031744]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:55612 - "GET /health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4031744]
+INFO:     Stopping reloader process [4031624]

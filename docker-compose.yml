@@ -1,0 +1,21 @@
+services:
+  api:
+    build: .
+    ports:
+      - "57137:57137"
+    env_file:
+      - .env_1647722f-3c54-46eb-956c-fc9f2595719b
+    depends_on:
+      - db
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: myuser
+      POSTGRES_PASSWORD: mypassword
+      POSTGRES_DB: gen_6bb7fd38ae
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+volumes:
+  postgres_data:
