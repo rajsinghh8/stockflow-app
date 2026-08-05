@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Stockflow frontend",
+    "slug": "stockflowfrontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.generated.stockflowfrontend.ios"
+    },
+    "android": {
+      "package": "com.generated.stockflowfrontend.android",
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "extra": {
+      "apiUrl": ""
+    },
+    "splash": {
+      "backgroundColor": "#FFFFFF"
+    }
+  }
+}
