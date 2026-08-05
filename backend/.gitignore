@@ -6,3 +6,7 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .code_index/
+
+.env
+.env.orig_backup
+.env_*
